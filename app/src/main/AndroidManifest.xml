@@ -25,14 +25,17 @@
         <activity
             android:name=".GameActivity"
             android:exported="false"
+            android:screenOrientation="sensorLandscape"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".SettingActivity"
             android:exported="false"
+            android:screenOrientation="sensorLandscape"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".SignLogActivity"
             android:exported="false"
+            android:screenOrientation="sensorLandscape"
             android:windowSoftInputMode="adjustResize" />
     </application>
 
