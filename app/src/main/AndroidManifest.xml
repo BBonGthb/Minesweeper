@@ -14,7 +14,6 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:screenOrientation="sensorLandscape"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -25,17 +24,14 @@
         <activity
             android:name=".GameActivity"
             android:exported="false"
-            android:screenOrientation="sensorLandscape"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".SettingActivity"
             android:exported="false"
-            android:screenOrientation="sensorLandscape"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".SignLogActivity"
             android:exported="false"
-            android:screenOrientation="sensorLandscape"
             android:windowSoftInputMode="adjustResize" />
     </application>
 
